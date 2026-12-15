@@ -10,11 +10,13 @@ p {
 }
 
 body {
-  background-color: rgb(85, 235, 255);
+  /* background-color: rgb(85, 235, 255);
   background-image: url(https://xesque.rocketseat.dev/platform/1760965821149.svg);
   background-repeat: no-repeat;
   background-position: center;
-  background-size: 500px;
+  background-size: 200px; */
+  background: url(https://xesque.rocketseat.dev/platform/1760965821149.svg)
+    no-repeat center/200px;
 }
 
 div {
