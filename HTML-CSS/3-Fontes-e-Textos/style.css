@@ -1,0 +1,32 @@
+h1 {
+  font-family: sans-serif;
+  font-size: 35px;
+}
+
+p {
+  font-family: sans-serif;
+  font-size: 15px;
+  line-height: 1.2; /* Por padrão, utilizar multiplicador para que acompanhe o tamanho da fonte */
+
+  /* font-style: italic; (Para deixar em itálico)*/
+  /* text-align: center; */
+}
+
+mark {
+  color: red;
+  font-weight: bold; /* Negrito */
+  text-transform: uppercase; /* Maiúscula ou minúscula */
+}
+
+a {
+  text-decoration: overline blue dotted 3px;
+  /* text-decoration: none; (Retira o sublinhado do link)*/
+}
+
+.webfont {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
