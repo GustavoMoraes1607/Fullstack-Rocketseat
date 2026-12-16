@@ -3,9 +3,59 @@
   padding: 0;
 }
 
+#headline {
+  margin-bottom: 2px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #e1624f;
+}
+
+figcaption {
+  text-align: center;
+  font-size: 16px;
+  font-style: italic;
+  color: #333333;
+}
+
+h1 {
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+h2 {
+  font-size: 32px;
+}
+
+h3 {
+  font-size: 28px;
+}
+
+h1,
+h2 {
+  margin-top: 0px;
+  color: #1b1b1b;
+  font-weight: bold;
+}
+
+p {
+  font-size: 16px;
+  color: #333333;
+}
+
+div + div {
+  margin-top: 48px;
+}
+
+img {
+  width: 100%;
+  border-radius: 28px;
+}
+
 body {
   font-family: "Open Sans", sans-serif;
   font-optical-sizing: auto;
   width: 1120px;
   margin: 80px 88px 80px 137px;
+  box-sizing: border-box;
+  justify-content: center;
 }
